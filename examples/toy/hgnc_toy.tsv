@@ -1,0 +1,7 @@
+hgnc_id	symbol	name	locus_group	locus_type	status	prev_symbol	entrez_id	ensembl_gene_id
+HGNC:1	GENEA	toy gene A	protein-coding gene	gene with protein product	Approved	OLDA	101	ENSG00000000001
+HGNC:2	GENEB	toy gene B	protein-coding gene	gene with protein product	Approved		102	ENSG00000000002
+HGNC:3	GENEC	toy gene C	protein-coding gene	gene with protein product	Approved		103	ENSG00000000003
+HGNC:4	GENED	toy gene D	protein-coding gene	gene with protein product	Approved		104	ENSG00000000004
+HGNC:5	GONEX	withdrawn toy gene	protein-coding gene	gene with protein product	Symbol Withdrawn		105	ENSG00000000005
+HGNC:6	GENEF	toy gene F	protein-coding gene	gene with protein product	Approved	"OLDF|OLDA"	106	ENSG00000000006

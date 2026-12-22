@@ -1,0 +1,12 @@
+##fileformat=VCFv4.1
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO
+1	100	.	A	G	.	.	GENEINFO=GENEA:101;CLNSIG=Pathogenic;MC=SO:0001583|missense_variant
+1	110	.	A	G	.	.	GENEINFO=GENEA:101;CLNSIG=Likely_pathogenic;MC=SO:0001583|missense_variant
+1	120	.	A	G	.	.	GENEINFO=GENEA:101;CLNSIG=Pathogenic;MC=SO:0001587|nonsense
+1	130	.	A	G	.	.	GENEINFO=GENEA:101;CLNSIG=Benign;MC=SO:0001583|missense_variant
+1	140	.	A	G	.	.	GENEINFO=GENEA:101;CLNSIG=Benign;MC=SO:0001819|synonymous_variant
+1	150	.	A	G	.	.	GENEINFO=GENEA:101;CLNSIG=Uncertain_significance;MC=SO:0001583|missense_variant
+1	200	.	A	G	.	.	GENEINFO=GENEB:102;CLNSIG=Pathogenic;MC=SO:0001627|intron_variant
+1	210	.	A	G	.	.	GENEINFO=GENEB:102;CLNSIG=Likely_benign;MC=SO:0001819|synonymous_variant
+1	300	.	A	G	.	.	GENEINFO=GENEC:103|GENED:104;CLNSIG=Pathogenic;MC=SO:0001589|frameshift_variant
+1	400	.	A	G	.	.	GENEINFO=GENEX:999;CLNSIG=Pathogenic;MC=SO:0001587|nonsense

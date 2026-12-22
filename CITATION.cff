@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use gene-priors, please cite it as below and cite the sources you use (README, Data sources)."
+title: "gene-priors: one gene table from public sources, with source, licence and leakage tag per column"
+authors:
+  - family-names: Smirnov
+    given-names: Dmitrii
+    orcid: "https://orcid.org/0000-0002-5802-844X"
+    affiliation: "Helmholtz Munich; Technical University of Munich (TUM)"
+version: 0.1.0.dev0
+license: MIT
+repository-code: "https://github.com/mityasmirnov/gene-priors"
+type: software
+keywords:
+  - rare disease
+  - gene constraint
+  - gene priors
+  - leakage

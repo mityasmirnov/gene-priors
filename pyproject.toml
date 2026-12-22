@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gene-priors"
+version = "0.1.0.dev0"
+description = "One gene table from public sources; every column carries its source, licence and a leakage tag."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Dmitrii Smirnov" }]
+dependencies = ["pandas>=2.0"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+genepriors = "genepriors.cli:main"
+
+[tool.setuptools]
+packages = ["genepriors"]
+
+[tool.setuptools.package-data]
+genepriors = ["columns.tsv"]
